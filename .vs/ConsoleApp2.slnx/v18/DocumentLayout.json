@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Qonaq\\Desktop\\ConsoleApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A76CBAC-6BB3-4A0D-A028-69853712F7B1}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\qonaq\\desktop\\consoleapp2\\consoleapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A76CBAC-6BB3-4A0D-A028-69853712F7B1}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A76CBAC-6BB3-4A0D-A028-69853712F7B1}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\qonaq\\desktop\\consoleapp2\\consoleapp2\\models\\example.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A76CBAC-6BB3-4A0D-A028-69853712F7B1}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\models\\example.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A76CBAC-6BB3-4A0D-A028-69853712F7B1}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\qonaq\\desktop\\consoleapp2\\consoleapp2\\models\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A76CBAC-6BB3-4A0D-A028-69853712F7B1}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\models\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A76CBAC-6BB3-4A0D-A028-69853712F7B1}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\qonaq\\desktop\\consoleapp2\\consoleapp2\\iexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A76CBAC-6BB3-4A0D-A028-69853712F7B1}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\iexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A76CBAC-6BB3-4A0D-A028-69853712F7B1}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\qonaq\\desktop\\consoleapp2\\consoleapp2\\utils\\intextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A76CBAC-6BB3-4A0D-A028-69853712F7B1}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\utils\\intextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IntExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Qonaq\\Desktop\\ConsoleApp2\\ConsoleApp2\\Utils\\IntExtensions.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\Utils\\IntExtensions.cs",
+              "ToolTip": "C:\\Users\\Qonaq\\Desktop\\ConsoleApp2\\ConsoleApp2\\Utils\\IntExtensions.cs",
+              "RelativeToolTip": "ConsoleApp2\\Utils\\IntExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:40:19.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Example.cs",
+              "DocumentMoniker": "C:\\Users\\Qonaq\\Desktop\\ConsoleApp2\\ConsoleApp2\\Models\\Example.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\Models\\Example.cs",
+              "ToolTip": "C:\\Users\\Qonaq\\Desktop\\ConsoleApp2\\ConsoleApp2\\Models\\Example.cs",
+              "RelativeToolTip": "ConsoleApp2\\Models\\Example.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:40:15.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IExample.cs",
+              "DocumentMoniker": "C:\\Users\\Qonaq\\Desktop\\ConsoleApp2\\ConsoleApp2\\IExample.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\IExample.cs",
+              "ToolTip": "C:\\Users\\Qonaq\\Desktop\\ConsoleApp2\\ConsoleApp2\\IExample.cs",
+              "RelativeToolTip": "ConsoleApp2\\IExample.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:39:56.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Qonaq\\Desktop\\ConsoleApp2\\ConsoleApp2\\Models\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\Models\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\Qonaq\\Desktop\\ConsoleApp2\\ConsoleApp2\\Models\\LoginDTO.cs",
+              "RelativeToolTip": "ConsoleApp2\\Models\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:14:09.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Qonaq\\Desktop\\ConsoleApp2\\ConsoleApp2\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\Program.cs",
+              "ToolTip": "C:\\Users\\Qonaq\\Desktop\\ConsoleApp2\\ConsoleApp2\\Program.cs",
+              "RelativeToolTip": "ConsoleApp2\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwB8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T10:14:24.208Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
